@@ -10,7 +10,7 @@ If you have NPM installed,
 
 `npm install myanmar-phonenumber --save`
 
-Or if you're using for browser, [download](https://raw.githubusercontent.com/kaungmyatlwin/myanmar-phonenumber-js/master/myanmar.phonenumber.js) it and include in your document as shown below.
+Or if you're using for browser, [download](https://raw.githubusercontent.com/kaungmyatlwin/myanmar-phonenumber/master/myanmar-phonenumber.js) it and include in your document as shown below.
 
 For CDN users, include the following URL.
 
@@ -19,9 +19,8 @@ For CDN users, include the following URL.
 ### Usage
 
 In browser
-```javascript
-// this is example script
-<script src="path/to/myanmar.phonenumber.js"></script>
+```html
+<script src="path/to/myanmar-phonenumber.js"></script>
 <script>
     console.log(myanmarPhoneNumber.normalizeInput('+၉၅၉၇၈၄၁၂၃၄၅၆')); // returns 09784123456
     console.log(myanmarPhoneNumber.normalizeInput('+959784123456')); // returns 09784123456
@@ -34,7 +33,7 @@ In browser
 In Node environment
 
 ```javascript
-var myanmarPhoneNumber = require('/path/to/myanmar.phonenumber.js');
+var myanmarPhoneNumber = require('myanmar-phonenumber');
 console.log(myanmarPhoneNumber.normalizeInput('+၉၅၉၇၈၄၁၂၃၄၅၆')); // returns 09784123456
 console.log(myanmarPhoneNumber.normalizeInput('+959784123456')); // returns 09784123456
 console.log(myanmarPhoneNumber.getTelecomName('09978412345')); // returns Ooredoo
